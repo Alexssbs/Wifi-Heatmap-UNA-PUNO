@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo legible para textos sobre el mapa (atribución, avisos) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/wm_map_overlay" />
+    <corners android:radius="12dp" />
+</shape>

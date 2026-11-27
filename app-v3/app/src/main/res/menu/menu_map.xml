@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Acciones de importación y exportación agrupadas para que el mapa quede despejado -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_map_legend"
+        android:icon="@drawable/ic_info"
+        android:title="@string/map_legend"
+        app:showAsAction="ifRoom" />
+
+    <group android:id="@+id/group_map_points">
+        <item
+            android:id="@+id/action_map_import_points"
+            android:icon="@drawable/ic_upload"
+            android:title="@string/menu_import_points"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/action_map_export_points"
+            android:icon="@drawable/ic_share"
+            android:title="@string/menu_export_points"
+            app:showAsAction="never">
+            <menu>
+                <item
+                    android:id="@+id/action_map_export_points_save"
+                    android:title="@string/action_save_file" />
+                <item
+                    android:id="@+id/action_map_export_points_share"
+                    android:title="@string/action_share" />
+            </menu>
+        </item>
+        <item
+            android:id="@+id/action_map_archived"
+            android:icon="@drawable/ic_archive"
+            android:title="@string/menu_archived_points"
+            app:showAsAction="never" />
+    </group>
+
+    <group android:id="@+id/group_map_sectors">
+        <item
+            android:id="@+id/action_map_import_sectors"
+            android:icon="@drawable/ic_layers"
+            android:title="@string/menu_import_sectors"
+            app:showAsAction="never" />
+    </group>
+
+    <group android:id="@+id/group_map_more">
+        <item
+            android:id="@+id/action_map_exchange"
+            android:icon="@drawable/ic_folder"
+            android:title="@string/menu_exchange_all"
+            app:showAsAction="never" />
+    </group>
+</menu>

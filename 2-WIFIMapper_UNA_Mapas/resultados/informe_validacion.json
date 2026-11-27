@@ -1,0 +1,99 @@
+{
+  "archivo": "D:\\__UNIVERSIDAD\\X_Semestre\\__SO__\\0-COINSI\\Puntos\\170-puntos-recolectados\\2-WIFIMapper_UNA_Mapas\\resultados\\puntos_idw.csv",
+  "filas_leidas": 169,
+  "puntos_elegibles": 169,
+  "puntos_esperados": 169,
+  "hallazgos": [
+    {
+      "nivel": "INFO",
+      "codigo": "incompletas_conservadas",
+      "detalle": "15 puntos con estado_original='Incompleta' tienen una lectura válida y se conservan.",
+      "filas": [
+        103,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        170
+      ]
+    },
+    {
+      "nivel": "INFO",
+      "codigo": "precision_vacia",
+      "detalle": "4 puntos sin precision_gps_m (origen: {'plano': 4}); dato opcional, no se excluyen.",
+      "filas": [
+        32,
+        133,
+        142,
+        143
+      ]
+    },
+    {
+      "nivel": "INFO",
+      "codigo": "ids_con_huecos",
+      "detalle": "Los punto_id no son consecutivos (8 ausentes entre 1 y 177: [32, 46, 47, 48, 105, 109, 116, 121]). La secuencia de IDs no determina el motivo de su ausencia.",
+      "filas": []
+    },
+    {
+      "nivel": "INFO",
+      "codigo": "conteo_ok",
+      "detalle": "169 puntos elegibles, igual a los 169 esperados.",
+      "filas": []
+    }
+  ],
+  "preparacion": {
+    "visitas_objetivo": 197,
+    "puntos_visitados": 170,
+    "ids_sin_medicion_util": [
+      109
+    ]
+  },
+  "distancia_zonas_m": 30,
+  "zonas": 43,
+  "parametros": {
+    "potencia": 2.0,
+    "vecinos": 8,
+    "radio_m": 60.0,
+    "min_vecinos": 3,
+    "dist_max_m": 30.0,
+    "celda_m": 3.0,
+    "poligono": null
+  },
+  "crs_calculo": "EPSG:32719",
+  "limite_estimacion": "Envolvente convexa de los puntos medidos (única geometría disponible)",
+  "cuadricula": {
+    "nx": 258,
+    "ny": 214,
+    "celdas_por_categoria": {
+      "aceptable": 11234,
+      "debil": 5473,
+      "muy_debil": 3851,
+      "sin_estimacion": 34654
+    }
+  },
+  "conteo_puntos": {
+    "total": 169,
+    "aceptable": 89,
+    "debil": 36,
+    "muy_debil": 44
+  },
+  "alineacion_capa_web": {
+    "puntos": 169,
+    "discrepancias": 0,
+    "diferencias_por_borde_de_pixel": 2,
+    "puntos_en_celda_estimada": 159
+  },
+  "figura": {
+    "mapa_base": true,
+    "motivo_sin_mapa_base": ""
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Carpetas que FileProvider puede compartir: solo las exportaciones temporales -->
+<paths>
+    <cache-path
+        name="exportaciones"
+        path="exports/" />
+</paths>

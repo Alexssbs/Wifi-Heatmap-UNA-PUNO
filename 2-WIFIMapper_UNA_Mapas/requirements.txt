@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+pyproj>=3.6
+shapely>=2.0
+matplotlib>=3.8
+pillow>=10.0

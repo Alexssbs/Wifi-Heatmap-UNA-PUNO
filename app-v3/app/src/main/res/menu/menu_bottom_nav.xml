@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Las cuatro pestañas, compartidas por Medir/Mapa/Resultados y por Redes -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/nav_measure"
+        android:icon="@drawable/ic_gps_fixed"
+        android:title="@string/nav_measure"
+        app:contentDescription="@string/nav_measure" />
+
+    <item
+        android:id="@+id/nav_map"
+        android:icon="@drawable/ic_public"
+        android:title="@string/nav_map"
+        app:contentDescription="@string/nav_map" />
+
+    <item
+        android:id="@+id/nav_networks"
+        android:icon="@drawable/ic_radar"
+        android:title="@string/nav_networks"
+        app:contentDescription="@string/nav_networks" />
+
+    <item
+        android:id="@+id/nav_results"
+        android:icon="@drawable/ic_table"
+        android:title="@string/nav_results"
+        app:contentDescription="@string/nav_results" />
+</menu>

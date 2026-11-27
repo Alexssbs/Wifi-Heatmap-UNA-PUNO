@@ -1,0 +1,55 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Tema base Material 3. Los colores cambian solos entre claro y oscuro
+        porque values-night/colors.xml redefine cada color.
+    -->
+    <style name="Base.Theme.WifiMapper" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/wm_primary</item>
+        <item name="colorOnPrimary">@color/wm_on_primary</item>
+        <item name="colorPrimaryContainer">@color/wm_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/wm_on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/wm_inverse_primary</item>
+
+        <item name="colorSecondary">@color/wm_secondary</item>
+        <item name="colorOnSecondary">@color/wm_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/wm_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/wm_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/wm_tertiary</item>
+        <item name="colorOnTertiary">@color/wm_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/wm_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/wm_on_tertiary_container</item>
+
+        <item name="colorError">@color/wm_error</item>
+        <item name="colorOnError">@color/wm_on_error</item>
+        <item name="colorErrorContainer">@color/wm_error_container</item>
+        <item name="colorOnErrorContainer">@color/wm_on_error_container</item>
+
+        <item name="android:colorBackground">@color/wm_background</item>
+        <item name="colorOnBackground">@color/wm_on_background</item>
+        <item name="colorSurface">@color/wm_surface</item>
+        <item name="colorOnSurface">@color/wm_on_surface</item>
+        <item name="colorSurfaceVariant">@color/wm_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/wm_on_surface_variant</item>
+        <item name="colorOutline">@color/wm_outline</item>
+        <item name="colorOutlineVariant">@color/wm_outline_variant</item>
+        <item name="colorSurfaceInverse">@color/wm_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/wm_inverse_on_surface</item>
+        <item name="colorSurfaceDim">@color/wm_surface_dim</item>
+        <item name="colorSurfaceBright">@color/wm_surface_bright</item>
+        <item name="colorSurfaceContainerLowest">@color/wm_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/wm_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/wm_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/wm_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/wm_surface_container_highest</item>
+
+        <!-- Títulos con Barlow Semi Condensed; el texto corrido sigue en Roboto -->
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.WifiMapper.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.WifiMapper.TitleLarge</item>
+
+        <item name="android:windowLightStatusBar" tools:targetApi="23">@bool/wm_light_system_bars</item>
+    </style>
+
+    <style name="Theme.WifiMapper" parent="Base.Theme.WifiMapper" />
+</resources>

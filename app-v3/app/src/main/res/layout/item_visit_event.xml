@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Un hecho de la actividad de una visita (hora, ícono y texto) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="24dp"
+    android:paddingTop="6dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="6dp">
+
+    <TextView
+        android:id="@+id/tv_event_time"
+        android:layout_width="68dp"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.WifiMapper.Mono" />
+
+    <ImageView
+        android:id="@+id/iv_event_icon"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginTop="1dp"
+        android:layout_marginEnd="10dp"
+        android:importantForAccessibility="no" />
+
+    <TextView
+        android:id="@+id/tv_event_text"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorOnSurface" />
+</LinearLayout>

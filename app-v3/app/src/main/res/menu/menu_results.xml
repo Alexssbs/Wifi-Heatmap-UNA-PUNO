@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_results_exchange"
+        android:icon="@drawable/ic_share"
+        android:title="@string/menu_exchange_all"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_results_archived"
+        android:icon="@drawable/ic_archive"
+        android:title="@string/menu_archived_points"
+        app:showAsAction="never" />
+</menu>

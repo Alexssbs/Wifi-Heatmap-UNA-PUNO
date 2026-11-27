@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Copia de seguridad y transferencia entre dispositivos (Android 12 o superior):
+   los escaneos se excluyen porque contienen el historial de ubicaciones.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude
+            domain="file"
+            path="wifi_logs/" />
+        <exclude domain="database" path="." />
+    </cloud-backup>
+    <device-transfer>
+        <exclude
+            domain="file"
+            path="wifi_logs/" />
+        <exclude domain="database" path="." />
+    </device-transfer>
+</data-extraction-rules>

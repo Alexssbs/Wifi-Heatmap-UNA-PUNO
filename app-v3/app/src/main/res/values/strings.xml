@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="es">
+    <string name="app_name">WiFi Mapper</string>
+
+    <!-- Barra superior y menú -->
+    <string name="menu_search">Buscar</string>
+    <string name="search_hint">Nombre de red o BSSID</string>
+    <string name="menu_export">Exportar</string>
+    <string name="menu_settings">Ajustes de escaneo</string>
+    <string name="menu_help">Cómo hacer un buen mapa</string>
+    <string name="menu_clear">Borrar escaneos guardados</string>
+    <string name="menu_about">Acerca de</string>
+
+    <!-- Botón principal -->
+    <string name="action_start">Iniciar escaneo</string>
+    <string name="action_stop">Detener</string>
+
+    <!-- Panel de estado -->
+    <string name="stat_networks">redes</string>
+    <string name="stat_scans">escaneos</string>
+    <string name="stat_open">abiertas</string>
+    <string name="stat_time">duración</string>
+    <string name="radar_description">Radar de redes: cuanto más cerca del centro, mejor señal</string>
+    <string name="gps_waiting">GPS en espera</string>
+    <string name="gps_searching">Buscando GPS…</string>
+    <string name="gps_good">GPS ±%1$d m</string>
+    <string name="gps_weak">GPS débil ±%1$d m</string>
+    <string name="gps_location_off">Ubicación apagada</string>
+    <string name="gps_no_permission">Sin permiso de ubicación</string>
+    <string name="wifi_on">Wi-Fi activo</string>
+    <string name="wifi_off">Wi-Fi apagado</string>
+    <string name="coords_none">Sin posición todavía</string>
+    <string name="coords_line">%1$s, %2$s (hace %3$s)</string>
+    <string name="hint_idle">Pulsa «Iniciar escaneo» y camina despacio por la zona que quieres mapear.</string>
+    <string name="hint_scanning">Puedes apagar la pantalla: el escaneo sigue en segundo plano.</string>
+    <string name="hint_throttled">Android está limitando los escaneos (unos 4 cada 2 minutos). Para mapas más densos, mira «Cómo hacer un buen mapa» en el menú.</string>
+    <string name="hint_no_gps">Los escaneos se guardan sin coordenadas hasta que el GPS sea preciso. Busca cielo abierto.</string>
+    <string name="hint_location_off">Activa la ubicación del teléfono: sin ella Android no muestra redes Wi-Fi.</string>
+    <string name="hint_wifi_off">Activa el Wi-Fi para detectar redes.</string>
+
+    <!-- Filtros y orden de la lista -->
+    <string name="filter_all">Todas (%1$d)</string>
+    <string name="filter_in_range">Al alcance (%1$d)</string>
+    <string name="filter_24">2,4 GHz (%1$d)</string>
+    <string name="filter_5">5 GHz (%1$d)</string>
+    <string name="filter_6">6 GHz (%1$d)</string>
+    <string name="filter_open">Abiertas (%1$d)</string>
+    <string name="sort_description">Ordenar la lista</string>
+    <string name="sort_signal">Por señal</string>
+    <string name="sort_name">Por nombre</string>
+    <string name="sort_channel">Por canal</string>
+    <string name="sort_recent">Vistas hace menos tiempo</string>
+
+    <!-- Filas de la lista -->
+    <string name="hidden_network">Red oculta</string>
+    <string name="rssi_value">%1$d dBm</string>
+    <string name="channel_value">canal %1$d</string>
+    <string name="distance_value">~%1$s m</string>
+    <string name="seen_ago">hace %1$s</string>
+    <string name="band_24">2,4 GHz</string>
+    <string name="band_5">5 GHz</string>
+    <string name="band_6">6 GHz</string>
+    <string name="band_unknown">Banda desconocida</string>
+    <string name="security_open">Abierta</string>
+    <string name="network_row_description">%1$s, %2$d dBm, %3$s, %4$s</string>
+
+    <!-- Estado vacío -->
+    <string name="empty_title">Todavía no hay redes</string>
+    <string name="empty_text">Pulsa «Iniciar escaneo». Las redes aparecerán aquí y en el radar.</string>
+    <string name="empty_filtered">Ninguna red coincide con la búsqueda o el filtro.</string>
+
+    <!-- Detalle de una red -->
+    <string name="detail_signal">Señal actual</string>
+    <string name="detail_signal_value">%1$d dBm, calidad %2$d %%</string>
+    <string name="detail_best_avg">Mejor y promedio</string>
+    <string name="detail_best_avg_value">%1$d dBm y %2$d dBm</string>
+    <string name="detail_frequency">Frecuencia</string>
+    <string name="detail_frequency_value">%1$d MHz, canal %2$d, ancho %3$d MHz</string>
+    <string name="detail_band">Banda</string>
+    <string name="detail_security">Seguridad</string>
+    <string name="detail_standard">Estándar</string>
+    <string name="detail_distance">Distancia estimada</string>
+    <string name="detail_distance_value">~%1$s m (orientativa: paredes y obstáculos la cambian mucho)</string>
+    <string name="detail_seen">Detecciones</string>
+    <string name="detail_seen_value">%1$d veces, entre las %2$s y las %3$s</string>
+    <string name="detail_capabilities">Capacidades anunciadas</string>
+    <string name="detail_unknown">Desconocido</string>
+    <string name="network_security_note">%1$s. %2$s</string>
+    <string name="action_copy_bssid">Copiar BSSID</string>
+    <string name="copied_bssid">BSSID copiado</string>
+    <string name="action_close">Cerrar</string>
+
+    <string name="security_desc_open">Sin contraseña ni cifrado: cualquiera cerca puede leer el tráfico que no use HTTPS.</string>
+    <string name="security_desc_wep">Cifrado obsoleto: se puede romper en minutos.</string>
+    <string name="security_desc_wpa">Cifrado antiguo (TKIP), considerado inseguro.</string>
+    <string name="security_desc_wpa2">Seguro si la contraseña es larga y única.</string>
+    <string name="security_desc_wpa2_wpa3">Modo de transición: acepta dispositivos WPA2 y WPA3.</string>
+    <string name="security_desc_wpa3">El estándar más reciente: resiste los ataques de diccionario contra la contraseña.</string>
+    <string name="security_desc_owe">Red abierta con cifrado automático (Enhanced Open): no pide contraseña, pero cifra el tráfico.</string>
+    <string name="security_desc_enterprise">Cada persona entra con su propio usuario (802.1X). Típico de empresas y universidades.</string>
+    <string name="security_desc_wapi">Estándar de seguridad inalámbrica usado en China.</string>
+
+    <!-- Exportación -->
+    <string name="export_title">Exportar datos</string>
+    <string name="export_summary">%1$d escaneos guardados, %2$d con posición GPS (%3$s).</string>
+    <string name="export_summary_loading">Contando escaneos guardados…</string>
+    <string name="export_summary_empty">Aún no hay escaneos guardados. Inicia un escaneo para empezar.</string>
+    <string name="export_downloads_title">Guardar en Descargas</string>
+    <string name="export_downloads_subtitle">Crea un ZIP en la carpeta Descargas/WiFiMapper</string>
+    <string name="export_downloads_subtitle_legacy">Elige dónde guardar el ZIP (por ejemplo, Descargas)</string>
+    <string name="export_share_title">Compartir ZIP</string>
+    <string name="export_share_subtitle">Envíalo por WhatsApp, Gmail, Drive o Bluetooth</string>
+    <string name="export_saveas_title">Guardar en otra ubicación</string>
+    <string name="export_saveas_subtitle">Elige la carpeta o Google Drive</string>
+    <string name="export_csv_title">Compartir tabla CSV</string>
+    <string name="export_csv_subtitle">Una fila por red, lista para Excel o Google Sheets</string>
+    <string name="export_kml_title">Compartir KML</string>
+    <string name="export_kml_subtitle">Abre las redes y tu recorrido en Google Earth</string>
+    <string name="export_note">El ZIP trae los escaneos originales (los lee el generador de mapas), dos tablas CSV y un KML.</string>
+    <string name="export_working">Preparando la exportación…</string>
+    <string name="export_done_downloads">Guardado en Descargas/WiFiMapper/%1$s</string>
+    <string name="export_done_file">Exportación guardada: %1$s</string>
+    <string name="export_failed">No se pudo exportar: %1$s</string>
+    <string name="export_no_data">No hay escaneos para exportar. Inicia un escaneo primero.</string>
+    <string name="export_chooser">Compartir exportación</string>
+    <string name="export_no_app">No hay ninguna app instalada que pueda recibir este archivo.</string>
+
+    <!-- Ajustes -->
+    <string name="settings_interval">Intervalo entre escaneos</string>
+    <string name="settings_interval_help">Android permite unos 4 escaneos cada 2 minutos por app. Si el intervalo es corto, algunos pedidos se ignoran sin causar problemas.</string>
+    <string name="settings_accuracy">Precisión GPS para guardar la posición</string>
+    <string name="settings_accuracy_help">Si el GPS es peor que este valor, el escaneo se guarda sin coordenadas para no ensuciar el mapa.</string>
+    <string name="settings_keep_screen">Mantener la pantalla encendida mientras escanea</string>
+    <string name="settings_seconds">%1$d s</string>
+    <string name="settings_meters">%1$d m</string>
+    <string name="settings_no_limit">Sin límite</string>
+    <string name="settings_saved">Ajustes guardados</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Ayuda -->
+    <string name="help_text">1. Activa la ubicación y el Wi-Fi del teléfono.\n\n2. Pulsa «Iniciar escaneo» y camina despacio. Cada escaneo guarda tu posición GPS y la señal de cada red.\n\n3. Recorre la zona desde varios lados: con más puntos, el generador ubica mejor cada router.\n\n4. Android limita los escaneos a unos 4 cada 2 minutos. Para mapas más densos, activa las opciones de desarrollador y desactiva «Limitación de búsqueda de Wi-Fi».\n\n5. Al terminar, usa Exportar y luego Guardar en Descargas. Copia el ZIP a la carpeta MapCreator de tu computadora.\n\n6. Ejecuta python Wifi_map_generator.py y abre resultados/mapa_wifi.html en el navegador.</string>
+    <string name="help_dev_options">Opciones de desarrollador</string>
+    <string name="dev_options_unavailable">Primero activa las opciones de desarrollador: en Ajustes, Información del teléfono, toca 7 veces «Número de compilación».</string>
+
+    <!-- Borrar datos -->
+    <string name="clear_title">¿Borrar los escaneos guardados?</string>
+    <string name="clear_message">Se eliminarán %1$d escaneos del teléfono. Exporta antes si los necesitas. Esta acción no se puede deshacer.</string>
+    <string name="clear_confirm">Borrar</string>
+    <string name="clear_done">Se borraron %1$d escaneos</string>
+    <string name="clear_while_scanning">Detén el escaneo antes de borrar los datos.</string>
+    <string name="clear_nothing">No hay escaneos guardados.</string>
+
+    <!-- Acerca de -->
+    <string name="about_text">Versión %1$s\n\nHerramienta de reconocimiento pasivo: detecta las redes Wi-Fi cercanas y registra su señal junto con tu posición GPS. No se conecta a ninguna red, no intercepta tráfico y no guarda contraseñas.\n\nProyecto original: WIFIMapper, de Joël Smith-Gravel.\nLicencia CC BY-NC-SA 4.0. Tipografía Barlow (SIL Open Font License 1.1). Íconos de Material Design (Apache 2.0).\n\nÚsala de forma responsable y respetando las leyes locales.</string>
+
+    <!-- Permisos y requisitos -->
+    <string name="perm_title">Permiso de ubicación</string>
+    <string name="perm_rationale">Android solo muestra las redes Wi-Fi cercanas a las apps con permiso de ubicación precisa. WiFi Mapper usa tu posición para dibujar el mapa y los datos se quedan en tu teléfono.</string>
+    <string name="perm_continue">Continuar</string>
+    <string name="perm_denied">Sin el permiso de ubicación precisa no se pueden detectar redes Wi-Fi.</string>
+    <string name="perm_precise_needed">Elegiste ubicación aproximada. Para detectar redes, cambia a «Ubicación precisa» en los permisos de la app.</string>
+    <string name="perm_open_settings">Abrir ajustes</string>
+    <string name="location_off_title">La ubicación está apagada</string>
+    <string name="location_off_text">Android no entrega resultados de Wi-Fi si la ubicación del teléfono está apagada.</string>
+    <string name="location_off_action">Activar ubicación</string>
+    <string name="action_enable">Activar</string>
+
+    <!-- Notificación del servicio -->
+    <string name="notif_channel_name">Escaneo en curso</string>
+    <string name="notif_channel_description">Indica que WiFi Mapper sigue escaneando en segundo plano</string>
+    <string name="notif_title">Escaneando redes Wi-Fi</string>
+    <string name="notif_text">%1$d redes detectadas en %2$d escaneos</string>
+
+    <!-- Mensajes -->
+    <string name="error_no_location_permission">Falta el permiso de ubicación precisa.</string>
+    <string name="error_foreground">Android no permitió iniciar el escaneo. Vuelve a intentarlo con la app abierta.</string>
+    <string name="scan_stopped">Escaneo detenido: %1$d escaneos guardados</string>
+
+    <!-- Tiempo -->
+    <string name="time_seconds">%1$d s</string>
+    <string name="time_minutes">%1$d min</string>
+    <string name="time_hours">%1$d h</string>
+
+    <!-- ======================================================================
+         WiFiMapper UNA 3.2: navegación común, Medir, Mapa, Resultados e intercambio
+         ====================================================================== -->
+
+    <!-- Navegación -->
+    <string name="nav_measure">Medir</string>
+    <string name="nav_map">Mapa</string>
+    <string name="nav_networks">Redes</string>
+    <string name="nav_results">Resultados</string>
+    <string name="networks_title">Redes Wi-Fi</string>
+    <string name="networks_show_all">Todas las redes</string>
+    <string name="networks_show_target_default">UNAP WIFI</string>
+
+    <!-- Acciones y textos comunes -->
+    <string name="action_change">Cambiar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_restore">Restaurar</string>
+    <string name="action_save_file">Guardar archivo</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_undo">Deshacer</string>
+    <string name="unit_dbm">dBm</string>
+    <string name="rssi_dbm">%d dBm</string>
+    <string name="rssi_none">sin RSSI</string>
+    <string name="osm_attribution">© OpenStreetMap contributors</string>
+    <string name="origin_gps">GPS</string>
+    <string name="origin_gps_accuracy">GPS ±%d m</string>
+    <string name="origin_plan">punto del plano</string>
+
+    <!-- Estado de la ubicación (Medir y Mapa) -->
+    <string name="loc_no_permission">Sin permiso de ubicación</string>
+    <string name="loc_off">Ubicación apagada</string>
+    <string name="loc_waiting">Buscando ubicación…</string>
+    <string name="loc_stale">Ubicación antigua · hace %s</string>
+    <string name="loc_ok">Ubicación ±%d m</string>
+
+    <!-- Medir -->
+    <string name="measure_title">Medición por punto</string>
+    <string name="measure_selected_point">Punto seleccionado</string>
+    <string name="measure_choose_point">Elegir punto</string>
+    <string name="measure_show_on_map">Ver en mapa</string>
+    <string name="measure_go_to_map">Ir al mapa</string>
+    <string name="measure_no_point_title">Selecciona un punto del recorrido</string>
+    <string name="measure_no_point_text">Elígelo de la lista o mantén pulsado sobre el mapa para crear uno.</string>
+    <string name="measure_no_points_yet">Todavía no hay puntos. Créalos en el mapa.</string>
+    <string name="measure_need_point">Primero marca o selecciona un punto en Mapa</string>
+    <string name="measure_target_label">Red objetivo (SSID exacto)</string>
+    <string name="measure_location_label">Ubicación</string>
+    <string name="measure_location_help">Límite GPS: %d m. Al iniciar eliges entre el punto del plano y el GPS.</string>
+    <string name="measure_start">Iniciar medición</string>
+    <string name="measure_protocol_hint">Quédate en el punto con esta pantalla abierta hasta completar la meta. Si sales de la app, la visita queda Incompleta.</string>
+    <string name="measure_last_visit">Última visita: %1$s · %2$s</string>
+    <string name="measure_other_networks">Visitas registradas: %1$d (ninguna de %2$s)</string>
+    <string name="measure_never_visited">Sin visitas todavía</string>
+    <string name="measure_result_title">%1$s · visita registrada: %2$s</string>
+    <string name="measure_result_detail">%1$d de %2$d escaneos válidos · %3$d con %4$s · %5$s</string>
+    <string name="measure_view_activity">Ver actividad</string>
+    <string name="measure_start_failed">No se pudo iniciar la visita: %s</string>
+    <string name="measure_wifi_off_title">Wi-Fi apagado</string>
+    <string name="measure_wifi_off_text">El Wi-Fi está apagado. Android solo entrega escaneos si el Wi-Fi está activo o si la búsqueda de redes Wi-Fi está habilitada en los ajustes de ubicación.</string>
+    <string name="measure_wifi_continue">Medir igual</string>
+    <plurals name="measure_goal">
+        <item quantity="one">Meta: %d escaneo válido por visita</item>
+        <item quantity="other">Meta: %d escaneos válidos por visita</item>
+    </plurals>
+
+    <!-- Ubicación de la visita -->
+    <string name="visit_location_title">Ubicación de la visita</string>
+    <string name="visit_location_message">Elige qué coordenadas guardar con esta visita.\n\nPunto del plano (%1$s): %2$s\n%3$s</string>
+    <string name="visit_location_gps_ok">GPS actual: ±%1$d m (límite %2$d m).</string>
+    <string name="visit_location_gps_weak">GPS no disponible para esta visita: ±%1$d m supera el límite de %2$d m.</string>
+    <string name="visit_location_gps_none">GPS no disponible: no hay una posición de los últimos 15 s.</string>
+    <string name="visit_location_plan">Confirmo el punto del plano</string>
+    <string name="visit_location_gps">GPS actual (±%d m)</string>
+
+    <!-- Captura de una visita -->
+    <string name="capture_title">Midiendo %s</string>
+    <string name="capture_point_line">%1$s · %2$s</string>
+    <string name="capture_progress">%1$d de %2$d</string>
+    <string name="capture_valid_scans">escaneos válidos</string>
+    <plurals name="capture_valid_scans_label">
+        <item quantity="one">escaneo válido</item>
+        <item quantity="other">escaneos válidos</item>
+    </plurals>
+    <string name="capture_elapsed">Tiempo</string>
+    <string name="capture_last_valid">Último válido</string>
+    <string name="capture_with_target">Con %s</string>
+    <string name="capture_no_valid_yet">Todavía no hay escaneos válidos en esta visita.</string>
+    <string name="capture_last_scan_detected">Último escaneo válido: %1$d lecturas nuevas · %2$s en %3$d BSSID, máx %4$d dBm</string>
+    <string name="capture_last_scan_not_detected">Último escaneo válido: %1$d lecturas nuevas · %2$s no detectada</string>
+    <string name="capture_location_line">Ubicación guardada: %1$s (%2$s)</string>
+    <string name="capture_finish_early">Finalizar antes</string>
+    <string name="capture_keep_open">Mantén esta pantalla abierta. Si sales de la app, la visita se guarda como Incompleta.</string>
+    <string name="capture_progress_description">%1$d de %2$d escaneos válidos; %3$d detectaron %4$s</string>
+    <string name="capture_finish_title">¿Finalizar antes de la meta?</string>
+    <string name="capture_finish_message">La visita quedará Incompleta con %1$d de %2$d escaneos válidos. Úsalo solo si no puedes completar la medición.</string>
+    <string name="capture_finish_confirm">Finalizar</string>
+    <string name="capture_continue">Seguir midiendo</string>
+    <string name="capture_finished_snack">%1$s: visita %2$s</string>
+
+    <!-- Estado de las solicitudes de escaneo (hechos, sin suponer causas) -->
+    <string name="scan_status_starting">Preparando la primera solicitud</string>
+    <string name="scan_status_starting_detail">La app pedirá un escaneo a Android cada 30 s.</string>
+    <string name="scan_status_waiting">Solicitud aceptada · esperando resultados</string>
+    <string name="scan_status_waiting_detail">Android aceptó la solicitud hace %1$d s. Próxima solicitud en %2$d s.</string>
+    <string name="scan_status_rejected">Android rechazó la solicitud de escaneo</string>
+    <string name="scan_status_rejected_detail">Nuevo intento en %d s. Si mientras tanto llegan lecturas nuevas, se cuentan.</string>
+    <string name="scan_status_not_updated">Android indicó que los resultados no se actualizaron</string>
+    <string name="scan_status_no_new">Llegaron resultados sin lecturas nuevas</string>
+    <string name="scan_status_no_new_detail">No cuentan como escaneo válido. Próxima solicitud en %d s.</string>
+    <string name="scan_status_valid">Escaneo válido registrado</string>
+    <string name="scan_status_next">Próxima solicitud en %d s.</string>
+    <string name="scan_status_counts">Solicitudes: %1$d · rechazadas: %2$d</string>
+
+    <!-- Ajustes de campo -->
+    <string name="field_settings_title">Ajustes de campo</string>
+    <string name="field_settings_ssid">SSID exacto</string>
+    <string name="field_settings_ssid_help">Debe coincidir exactamente, con mayúsculas y espacios.</string>
+    <string name="field_settings_ssid_error">Escribe el nombre de la red</string>
+    <string name="field_settings_goal">Escaneos válidos por visita</string>
+    <string name="field_settings_goal_help">Entre 1 y 20. El protocolo de campo usa 3.</string>
+    <string name="field_settings_goal_error">Usa un número entre 1 y 20</string>
+    <string name="field_settings_gps">Precisión máxima del GPS (m)</string>
+    <string name="field_settings_gps_help">Entre 1 y 100 m. Si el GPS es peor, se usa el punto del plano.</string>
+    <string name="field_settings_gps_error">Usa un número entre 1 y 100</string>
+
+    <!-- Mapa -->
+    <string name="map_title">Mapa del campus</string>
+    <string name="map_subtitle">Mantén pulsado para crear un punto</string>
+    <string name="map_legend">Leyenda</string>
+    <string name="map_floor_all">Piso: todos</string>
+    <string name="map_floor_value">Piso: %s</string>
+    <string name="map_floor_all_option">Todos los pisos</string>
+    <string name="map_floor_title">Filtrar por piso</string>
+    <string name="map_floor_description">Filtro de piso: %s. Toca para cambiarlo.</string>
+    <string name="map_follow_off">Seguir</string>
+    <string name="map_follow_on">Siguiendo</string>
+    <string name="map_follow_off_description">Seguir ubicación: desactivado. Toca para que el mapa te acompañe.</string>
+    <string name="map_follow_on_description">Seguir ubicación: activado. Toca para desactivarlo.</string>
+    <string name="map_follow_paused">Seguimiento pausado porque moviste el mapa. Toca Seguir para reactivarlo.</string>
+    <string name="map_follow_waiting">El mapa te seguirá en cuanto haya una ubicación disponible.</string>
+    <string name="map_my_location">Mi ubicación</string>
+    <string name="map_no_location_yet">Todavía no hay una ubicación disponible.</string>
+    <string name="map_location_is_old">La última ubicación es de hace %s.</string>
+    <string name="map_empty_hint">Mantén pulsado sobre el mapa para crear el primer punto del recorrido.</string>
+    <string name="map_legend_detected">Detectada · círculo</string>
+    <string name="map_legend_not_detected">No detectada · cuadrado</string>
+    <string name="map_legend_incomplete">Incompleta · triángulo</string>
+    <string name="map_legend_pending">Pendiente · rombo</string>
+    <string name="map_legend_location">Tu ubicación (el círculo indica la precisión)</string>
+
+    <!-- Menús de importación y exportación -->
+    <string name="menu_import_points">Importar puntos…</string>
+    <string name="menu_export_points">Exportar puntos</string>
+    <string name="menu_import_sectors">Importar sectores…</string>
+    <string name="menu_import_project">Importar proyecto…</string>
+    <string name="menu_archived_points">Puntos archivados</string>
+    <string name="menu_exchange_all">Exportar e importar</string>
+
+    <!-- Puntos del recorrido -->
+    <string name="point_choice_line">%1$s · %2$s · %3$s</string>
+    <string name="point_title_line">%1$s · %2$s</string>
+    <string name="point_measure_here">Medir aquí</string>
+    <string name="point_remove_from_map">Quitar del mapa</string>
+    <string name="point_archive">Archivar</string>
+    <string name="point_archive_description">Quitar %s del mapa: se archivará con su historial</string>
+    <string name="point_delete_description">Quitar %s del mapa: se eliminará porque no tiene visitas</string>
+    <string name="point_state_line">%1$s · %2$s · %3$s</string>
+    <string name="point_state_pending_line">%1$s · sin visitas de %2$s</string>
+    <string name="point_detail_label">Etiqueta</string>
+    <string name="point_detail_reference">Referencia física</string>
+    <string name="point_detail_sector">Sector</string>
+    <string name="point_detail_floor">Piso</string>
+    <string name="point_detail_state">Estado</string>
+    <string name="point_detail_visits">Visitas</string>
+    <string name="point_detail_coordinates">Coordenadas planificadas</string>
+    <string name="point_detail_id">Identificador</string>
+    <string name="point_default_floor">Exterior</string>
+    <string name="point_new_title">Nuevo punto del recorrido</string>
+    <string name="point_edit_title">Editar punto</string>
+    <string name="point_field_label">Etiqueta visible</string>
+    <string name="point_field_label_help">Por ejemplo, P07. Se ve en el mapa y sirve para coordinar con el equipo.</string>
+    <string name="point_field_reference">Referencia física *</string>
+    <string name="point_field_sector">Sector</string>
+    <string name="point_field_floor">Piso o exterior</string>
+    <string name="point_field_lat">Latitud</string>
+    <string name="point_field_lon">Longitud</string>
+    <string name="point_edit_keeps_visits">Las visitas ya registradas conservan sus propias coordenadas y datos.</string>
+    <string name="point_reference_error">Describe dónde está el punto</string>
+    <string name="point_lat_error">Latitud entre -90 y 90</string>
+    <string name="point_lon_error">Longitud entre -180 y 180</string>
+    <string name="point_label_in_use">Ya existe %1$s (%2$s)</string>
+    <string name="point_created">%s creado</string>
+    <string name="point_updated">%s actualizado</string>
+    <string name="point_delete_title">¿Eliminar %s?</string>
+    <string name="point_delete_message">%1$s (%2$s) no tiene visitas. Se eliminará del recorrido y no podrá recuperarse.</string>
+    <string name="point_deleted">%s eliminado</string>
+    <string name="point_delete_blocked">El punto tiene visitas: archívalo para conservar su historial</string>
+    <string name="point_archive_title">¿Quitar %s del mapa?</string>
+    <string name="point_archive_message">%1$s tiene %2$s. Se archivará: saldrá del mapa y del recorrido activo, pero sus visitas seguirán en Resultados y en las exportaciones. Puedes restaurarlo desde Puntos archivados.</string>
+    <string name="point_archived">%s archivado</string>
+    <string name="point_restored">%1$s restaurado con %2$s</string>
+    <plurals name="visit_count">
+        <item quantity="one">%d visita</item>
+        <item quantity="other">%d visitas</item>
+    </plurals>
+
+    <!-- Archivados -->
+    <string name="archived_title">Puntos archivados</string>
+    <string name="archived_subtitle">Fuera del mapa y del recorrido activo. Sus visitas siguen en Resultados y en las exportaciones.</string>
+    <string name="archived_empty">No hay puntos archivados.</string>
+    <string name="archived_meta">%1$s · %2$s · %3$s</string>
+    <string name="archived_restore_description">Restaurar %s al recorrido</string>
+    <string name="archived_tag">Archivado</string>
+
+    <!-- Resultados -->
+    <string name="results_title">Resultados</string>
+    <plurals name="results_subtitle">
+        <item quantity="one">%1$d visita mostrada de %2$d</item>
+        <item quantity="other">%1$d visitas mostradas de %2$d</item>
+    </plurals>
+    <string name="results_pending_points">Pendientes</string>
+    <string name="results_note">Conteos de las visitas filtradas. Pendientes: puntos activos sin visitas de %s. Las visitas de puntos archivados también se exportan.</string>
+    <string name="results_empty_title">Aún no hay visitas</string>
+    <string name="results_empty_text">Aquí aparecerán las visitas que registres en Medir.</string>
+    <string name="results_empty_filtered_title">Ninguna visita coincide</string>
+    <string name="results_empty_filtered_text">Cambia o quita los filtros.</string>
+    <string name="results_meta_line">%1$s · %2$s</string>
+    <string name="results_scans_line">%1$d/%2$d escaneos</string>
+    <string name="results_no_point">Sin punto</string>
+    <string name="results_row_description">%1$s, %2$s. %3$s, red %4$s, %5$s. Estado: %6$s</string>
+    <string name="export_heatmap_button">Exportar para mapa de calor</string>
+
+    <!-- Filtros de Resultados -->
+    <string name="filter_all_option">Todos</string>
+    <string name="filter_clear">Quitar filtros</string>
+    <string name="filter_sector_all">Sector: todos</string>
+    <string name="filter_sector_value">Sector: %s</string>
+    <string name="filter_sector_title">Filtrar por sector</string>
+    <string name="filter_date_all">Fecha: todas</string>
+    <string name="filter_date_value">Fecha: %s</string>
+    <string name="filter_date_title">Filtrar por fecha</string>
+    <string name="filter_date_today">Hoy</string>
+    <string name="filter_date_7days">Últimos 7 días</string>
+    <string name="filter_date_30days">Últimos 30 días</string>
+    <string name="filter_date_day">%1$s (%2$d)</string>
+    <string name="filter_ssid_all">Red: todas</string>
+    <string name="filter_ssid_value">Red: %s</string>
+    <string name="filter_ssid_title">Filtrar por red</string>
+    <string name="filter_state_all">Estado: todos</string>
+    <string name="filter_state_value">Estado: %s</string>
+    <string name="filter_state_title">Filtrar por estado</string>
+
+    <!-- Detalle y actividad de una visita -->
+    <string name="visit_activity_title">Actividad de la visita</string>
+    <string name="visit_activity_legacy">Visita registrada con una versión anterior: no hay registro de solicitudes. Se muestran los escaneos guardados.</string>
+    <string name="visit_activity_no_valid">No se registraron escaneos válidos. Abajo están los hechos que la app pudo confirmar.</string>
+    <string name="visit_activity_no_scans">No hay escaneos guardados.</string>
+    <string name="visit_activity_scan_detected">Escaneo %1$d: %2$d BSSID del SSID objetivo, máx %3$d dBm</string>
+    <string name="visit_activity_scan_empty">Escaneo %1$d: %2$s no detectada</string>
+    <string name="visit_state_archived">%s · punto archivado</string>
+    <string name="visit_detail_point">Punto</string>
+    <string name="visit_detail_place">Sector · piso</string>
+    <string name="visit_detail_time">Inicio y fin</string>
+    <string name="visit_time_value">%1$s → %2$s (%3$s)</string>
+    <string name="visit_detail_ssid">SSID</string>
+    <string name="visit_detail_scans">Escaneos</string>
+    <string name="visit_scans_value">%1$d de %2$d válidos · %3$d con detección</string>
+    <string name="visit_detail_rssi">RSSI</string>
+    <string name="visit_rssi_value">máx %1$d dBm · mediana %2$s dBm</string>
+    <string name="visit_rssi_not_detected">Vacío: la red no se detectó</string>
+    <string name="visit_detail_location">Ubicación</string>
+    <string name="visit_location_value">%1$s · %2$s</string>
+    <string name="visit_detail_requests">Solicitudes</string>
+    <string name="visit_requests_value">%1$d enviadas · %2$d rechazadas · %3$d sin lecturas nuevas</string>
+    <string name="visit_detail_note">Cierre</string>
+    <string name="visit_detail_id">Identificador</string>
+
+    <!-- Exportar e importar -->
+    <string name="exchange_title">Exportar e importar</string>
+    <string name="exchange_summary">%1$d puntos (%2$d archivados) · %3$d visitas · %4$d escaneos</string>
+    <string name="exchange_heatmap">Mapa de calor</string>
+    <string name="exchange_heatmap_subtitle">ZIP con puntos_medidos.csv, escaneos.csv, detecciones.csv y sectores.geojson si existe, listo para Python.</string>
+    <string name="exchange_heatmap_empty">Aún no hay visitas para exportar.</string>
+    <string name="exchange_earth">Google Earth</string>
+    <string name="exchange_earth_subtitle">puntos_cobertura.kml con puntos planificados y medidos; usa la visita más reciente de %s.</string>
+    <string name="exchange_earth_change_ssid">Cambiar red</string>
+    <string name="exchange_earth_choose_ssid">Red para Google Earth</string>
+    <string name="exchange_points">Solo puntos</string>
+    <string name="exchange_points_subtitle">puntos.geojson con el recorrido planificado (incluye pendientes y archivados), para otro teléfono o QGIS.</string>
+    <string name="exchange_project">Proyecto completo</string>
+    <string name="exchange_project_subtitle">proyecto_wifi.zip con puntos, visitas, escaneos, detecciones y sectores, para restaurar en otro teléfono. Importar también recupera el ZIP de mapa de calor de la versión 3.1.</string>
+    <string name="exchange_note">Guardar archivo abre el selector de Android para elegir la carpeta. Compartir abre la hoja del sistema para enviarlo por WhatsApp, Telegram, Gmail u otras apps.</string>
+    <string name="exchange_saved">Guardado: %1$s · %2$s</string>
+    <string name="exchange_project_summary">%1$d puntos · %2$d visitas · %3$d escaneos</string>
+    <string name="exchange_error_message">%s\n\nNo se modificó ningún dato.</string>
+    <string name="exchange_error_generic">Error: %s</string>
+    <string name="export_failed_title">No se pudo exportar</string>
+    <string name="export_destination_error">No se pudo abrir el destino</string>
+    <plurals name="summary_points">
+        <item quantity="one">%d punto</item>
+        <item quantity="other">%d puntos</item>
+    </plurals>
+    <plurals name="summary_visits">
+        <item quantity="one">%d visita</item>
+        <item quantity="other">%d visitas</item>
+    </plurals>
+
+    <string name="import_points_title">Importar puntos</string>
+    <string name="import_points_invalid">El archivo de puntos no es válido</string>
+    <string name="import_points_summary">%1$s · %2$d puntos\n• Se añadirán: %3$d\n• Ya existen sin cambios: %4$d\n• Con datos distintos: %5$d</string>
+    <string name="import_points_nothing">%1$s: los %2$d puntos ya existen en este teléfono. No hay nada que importar.</string>
+    <string name="import_points_done">Puntos: %1$d nuevos · %2$d reemplazados · %3$d sin cambios</string>
+    <string name="import_label_clash">%1$d puntos nuevos usan una etiqueta que ya existe aquí (%2$s). Tienen otro identificador, así que se importarán como puntos distintos.</string>
+    <string name="import_conflicts_header">Mismo identificador con datos distintos:</string>
+    <string name="import_more">… y %d más</string>
+    <string name="import_add">Importar</string>
+    <string name="import_add_keep_mine">Importar y conservar los míos</string>
+    <string name="import_replace">Reemplazar con el archivo</string>
+    <string name="import_failed_title">No se pudo importar</string>
+    <string name="import_read_error">No se pudo leer el archivo</string>
+    <string name="import_too_large">El archivo es demasiado grande</string>
+    <string name="import_sectors_title">Importar sectores</string>
+    <string name="import_sectors_invalid">El archivo de sectores no es válido</string>
+    <string name="import_sectors_new">Se cargarán %d polígonos de sectores.</string>
+    <string name="import_sectors_replace">Se cargarán %d polígonos y reemplazarán los sectores actuales.</string>
+    <string name="import_sectors_done">Sectores cargados: %d</string>
+    <string name="import_sectors_conflict_line">sectores.geojson distinto del de este teléfono</string>
+    <string name="import_project_title">Importar proyecto</string>
+    <string name="import_project_invalid">El paquete no es válido</string>
+    <string name="import_project_header">%1$s\nExportado: %2$s · WiFiMapper %3$s</string>
+    <string name="import_project_points">Puntos: %1$d nuevos · %2$d ya existen · %3$d con datos distintos</string>
+    <string name="import_project_visits">Visitas: %1$d nuevas · %2$d ya existen · %3$d con datos distintos</string>
+    <string name="import_project_scans">El paquete trae %1$d escaneos y %2$d detecciones.</string>
+    <string name="import_project_sectors_none">Sectores: el paquete no trae sectores.</string>
+    <string name="import_project_sectors_new">Sectores: se añadirán.</string>
+    <string name="import_project_sectors_same">Sectores: iguales a los de este teléfono.</string>
+    <string name="import_project_sectors_conflict">Sectores: distintos de los de este teléfono.</string>
+    <string name="import_project_nothing">%1$s ya está importado (%2$d puntos, %3$d visitas). No hay cambios.</string>
+    <string name="import_project_done">Proyecto importado: %1$d puntos nuevos, %2$d reemplazados · %3$d visitas nuevas, %4$d reemplazadas</string>
+    <string name="import_legacy_title">Recuperar datos de la versión 3.1</string>
+    <string name="import_legacy_header">%1$s es una exportación para mapa de calor (formato de WiFiMapper 3.1). Se pueden recuperar sus visitas, escaneos, detecciones y sectores.</string>
+    <string name="import_legacy_visits">Visitas: %1$d en el archivo · %2$d nuevas · %3$d ya están en este teléfono</string>
+    <string name="import_legacy_points">Puntos: %1$d nuevos · %2$d ya existen aquí</string>
+    <string name="import_legacy_scans">Se agregarán %1$d escaneos y %2$d detecciones.</string>
+    <string name="import_legacy_note">Este archivo no incluye los puntos sin visitas. La coordenada planificada de cada punto nuevo es la de su última visita con ubicación del plano o, si no hay, la de su última visita: revísala en el mapa.</string>
+    <string name="import_legacy_action">Recuperar</string>
+    <string name="import_legacy_nothing">Todo el contenido de %1$s ya está en este teléfono (%2$d visitas). No hay cambios.</string>
+    <string name="import_visit_conflict">Visita %d</string>
+</resources>

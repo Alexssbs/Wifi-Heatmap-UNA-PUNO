@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chip de opción única (se crea desde el código en el diálogo de ajustes) -->
+<com.google.android.material.chip.Chip xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.WifiMapper.Chip.Filter"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content" />

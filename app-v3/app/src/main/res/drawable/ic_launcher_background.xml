@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo del ícono: degradado turquesa con "curvas de nivel" como en un mapa topográfico -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#0A4452"
+                android:endX="108"
+                android:endY="108"
+                android:startColor="#0E7C86"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,50a24,24 0 1,0 48,0a24,24 0 1,0 -48,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#26FFFFFF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,50a33,33 0 1,0 66,0a33,33 0 1,0 -66,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#1CFFFFFF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,50a42,42 0 1,0 84,0a42,42 0 1,0 -84,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#14FFFFFF" />
+</vector>

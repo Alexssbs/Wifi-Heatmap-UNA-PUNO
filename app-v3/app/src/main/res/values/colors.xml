@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Paleta de WiFi Mapper (tema claro). El tema oscuro está en values-night/colors.xml.
+    Esquema Material 3 a partir de un turquesa "de cartografía" (#006874).
+-->
+<resources>
+    <color name="wm_primary">#006874</color>
+    <color name="wm_on_primary">#FFFFFF</color>
+    <color name="wm_primary_container">#97F0FF</color>
+    <color name="wm_on_primary_container">#001F24</color>
+    <color name="wm_inverse_primary">#4FD8EB</color>
+
+    <color name="wm_secondary">#4A6267</color>
+    <color name="wm_on_secondary">#FFFFFF</color>
+    <color name="wm_secondary_container">#CDE7EC</color>
+    <color name="wm_on_secondary_container">#051F23</color>
+
+    <color name="wm_tertiary">#525E7D</color>
+    <color name="wm_on_tertiary">#FFFFFF</color>
+    <color name="wm_tertiary_container">#DAE2FF</color>
+    <color name="wm_on_tertiary_container">#0E1B37</color>
+
+    <color name="wm_error">#BA1A1A</color>
+    <color name="wm_on_error">#FFFFFF</color>
+    <color name="wm_error_container">#FFDAD6</color>
+    <color name="wm_on_error_container">#410002</color>
+
+    <color name="wm_background">#F5FAFB</color>
+    <color name="wm_on_background">#171D1E</color>
+    <color name="wm_surface">#F5FAFB</color>
+    <color name="wm_on_surface">#171D1E</color>
+    <color name="wm_surface_variant">#DBE4E6</color>
+    <color name="wm_on_surface_variant">#3F484A</color>
+    <color name="wm_outline">#6F797A</color>
+    <color name="wm_outline_variant">#BFC8CA</color>
+    <color name="wm_inverse_surface">#2B3133</color>
+    <color name="wm_inverse_on_surface">#ECF2F3</color>
+    <color name="wm_surface_dim">#D5DBDC</color>
+    <color name="wm_surface_bright">#F5FAFB</color>
+    <color name="wm_surface_container_lowest">#FFFFFF</color>
+    <color name="wm_surface_container_low">#EFF5F6</color>
+    <color name="wm_surface_container">#E9EFF0</color>
+    <color name="wm_surface_container_high">#E3E9EA</color>
+    <color name="wm_surface_container_highest">#DEE3E5</color>
+
+    <!-- Bandas: paleta validada para daltonismo (azul/naranja/aguamarina). Son los mismos colores del mapa en Python.
+         Solo se usan como relleno (franja, radar); los textos van en tinta neutra. -->
+    <color name="wm_band_24">#EB6834</color>
+    <color name="wm_band_5">#2A78D6</color>
+    <color name="wm_band_6">#1BAF7A</color>
+    <color name="wm_band_unknown">#6F797A</color>
+    <color name="wm_risk">#BA1A1A</color>
+    <color name="wm_good">#1E7F4F</color>
+    <color name="wm_warn">#8F5A00</color>
+
+    <!-- Radar -->
+    <color name="wm_radar_disc">#E9EFF0</color>
+    <color name="wm_radar_ring">#BFC8CA</color>
+    <color name="wm_radar_label">#6F797A</color>
+    <color name="wm_radar_sweep">#006874</color>
+    <color name="wm_radar_signal_off">#BFC8CA</color>
+
+    <!-- Textos sobre el mapa (atribución, avisos): superficie casi opaca -->
+    <color name="wm_map_overlay">#EBF5FAFB</color>
+
+    <!-- Ícono de la app -->
+    <color name="wm_icon_bg_start">#0E7C86</color>
+    <color name="wm_icon_bg_end">#0A4452</color>
+</resources>

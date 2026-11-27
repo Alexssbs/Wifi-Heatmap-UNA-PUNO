@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Tipografía: Barlow Semi Condensed para títulos y cifras (estilo instrumento de medición) -->
+    <style name="TextAppearance.WifiMapper.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/barlow_semibold</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:textSize">23sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/barlow_semibold</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.Stat" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/barlow_semibold</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.StatLabel" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.Rssi" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/barlow_semibold</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.Tag" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/barlow_medium</item>
+        <item name="android:fontFamily">@font/barlow_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.WifiMapper.Mono" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- Chips de filtro de la lista -->
+    <style name="Widget.WifiMapper.Chip.Filter" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/TextAppearance.WifiMapper.Tag</item>
+    </style>
+
+    <!-- Chips de estado (GPS / Wi-Fi) dentro del panel -->
+    <style name="Widget.WifiMapper.Chip.Status" parent="Widget.Material3.Chip.Assist">
+        <item name="android:textAppearance">@style/TextAppearance.WifiMapper.Tag</item>
+        <item name="chipIconSize">18dp</item>
+        <item name="ensureMinTouchTargetSize">false</item>
+    </style>
+
+    <!-- Filas de las hojas inferiores (exportar) -->
+    <style name="Widget.WifiMapper.SheetRow" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">64dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.WifiMapper.SheetRowIcon" parent="">
+        <item name="android:layout_width">24dp</item>
+        <item name="android:layout_height">24dp</item>
+        <item name="android:layout_marginEnd">20dp</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Widget.WifiMapper.SheetRowTitle" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyLarge</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.WifiMapper.SheetRowSubtitle" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <!-- Etiquetas de sección en ajustes -->
+    <style name="Widget.WifiMapper.SectionLabel" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceTitleSmall</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <!-- Encabezado de grupo en hojas (Mapa de calor, Google Earth…) -->
+    <style name="TextAppearance.WifiMapper.GroupTitle" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/barlow_semibold</item>
+        <item name="android:fontFamily">@font/barlow_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">?attr/colorPrimary</item>
+    </style>
+
+    <!-- Cifra grande del progreso de una visita -->
+    <style name="TextAppearance.WifiMapper.Progress" parent="TextAppearance.WifiMapper.Stat">
+        <item name="android:textSize">44sp</item>
+        <item name="android:textColor">?attr/colorOnPrimaryContainer</item>
+    </style>
+
+    <!-- Chips flotantes sobre el mapa: elevados para leerse sobre las teselas -->
+    <style name="Widget.WifiMapper.Chip.Map" parent="Widget.Material3.Chip.Assist.Elevated">
+        <item name="android:textAppearance">@style/TextAppearance.WifiMapper.Tag</item>
+        <item name="chipIconSize">18dp</item>
+        <item name="chipBackgroundColor">?attr/colorSurfaceContainerLow</item>
+    </style>
+
+    <!-- Etiqueta «ícono + texto» de estado (Detectada, Pendiente…) -->
+    <style name="Widget.WifiMapper.StateTag" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">6dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.WifiMapper.Tag</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+
+    <style name="Widget.WifiMapper.HelpText" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+    </style>
+</resources>

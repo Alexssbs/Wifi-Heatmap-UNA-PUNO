@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Copia de seguridad (Android 11 o anterior): se guardan los ajustes,
+   pero NO los escaneos, porque contienen el historial de ubicaciones.
+-->
+<full-backup-content>
+    <exclude
+        domain="file"
+        path="wifi_logs/" />
+        <exclude domain="database" path="." />
+</full-backup-content>

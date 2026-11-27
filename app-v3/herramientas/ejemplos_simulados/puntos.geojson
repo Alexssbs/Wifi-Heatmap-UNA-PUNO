@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "name": "puntos",
+ "wifimapper": {
+  "formato": "wifimapper-puntos",
+  "version_formato": 1,
+  "version_app": "3.2",
+  "exportado_unix_ms": 1764093643000,
+  "puntos": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "5a1e0000-0000-4000-8000-000000000002",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.0158,
+     -15.8241
+    ]
+   },
+   "properties": {
+    "uid": "5a1e0000-0000-4000-8000-000000000002",
+    "etiqueta": "P01",
+    "referencia": "Puerta principal",
+    "sector": "Administración",
+    "piso": "Exterior",
+    "archivado": false,
+    "id_local": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5a1e0000-0000-4000-8000-000000000003",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.017,
+     -15.825
+    ]
+   },
+   "properties": {
+    "uid": "5a1e0000-0000-4000-8000-000000000003",
+    "etiqueta": "P02",
+    "referencia": "Biblioteca, hall \"central\"",
+    "sector": "Biblioteca",
+    "piso": "Piso 1",
+    "archivado": false,
+    "id_local": 2
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5a1e0000-0000-4000-8000-000000000004",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.0181,
+     -15.8262
+    ]
+   },
+   "properties": {
+    "uid": "5a1e0000-0000-4000-8000-000000000004",
+    "etiqueta": "P03",
+    "referencia": "Comedor",
+    "sector": "Bienestar",
+    "piso": "Exterior",
+    "archivado": false,
+    "id_local": 3
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5a1e0000-0000-4000-8000-000000000005",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.019,
+     -15.827
+    ]
+   },
+   "properties": {
+    "uid": "5a1e0000-0000-4000-8000-000000000005",
+    "etiqueta": "P04",
+    "referencia": "Laboratorio de redes",
+    "sector": "Ingenierías",
+    "piso": "Piso 2",
+    "archivado": false,
+    "id_local": 4
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "5a1e0000-0000-4000-8000-000000000006",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -70.02,
+     -15.828
+    ]
+   },
+   "properties": {
+    "uid": "5a1e0000-0000-4000-8000-000000000006",
+    "etiqueta": "P05",
+    "referencia": "Antiguo módulo",
+    "sector": "Ingenierías",
+    "piso": "Exterior",
+    "archivado": true,
+    "id_local": 5
+   }
+  }
+ ]
+}

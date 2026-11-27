@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta de WiFi Mapper (tema oscuro). -->
+<resources>
+    <color name="wm_primary">#4FD8EB</color>
+    <color name="wm_on_primary">#00363D</color>
+    <color name="wm_primary_container">#004F58</color>
+    <color name="wm_on_primary_container">#97F0FF</color>
+    <color name="wm_inverse_primary">#006874</color>
+
+    <color name="wm_secondary">#B1CBD0</color>
+    <color name="wm_on_secondary">#1C3438</color>
+    <color name="wm_secondary_container">#334B4F</color>
+    <color name="wm_on_secondary_container">#CDE7EC</color>
+
+    <color name="wm_tertiary">#BAC6EA</color>
+    <color name="wm_on_tertiary">#24304D</color>
+    <color name="wm_tertiary_container">#3B4664</color>
+    <color name="wm_on_tertiary_container">#DAE2FF</color>
+
+    <color name="wm_error">#FFB4AB</color>
+    <color name="wm_on_error">#690005</color>
+    <color name="wm_error_container">#93000A</color>
+    <color name="wm_on_error_container">#FFDAD6</color>
+
+    <color name="wm_background">#0E1415</color>
+    <color name="wm_on_background">#DEE3E5</color>
+    <color name="wm_surface">#0E1415</color>
+    <color name="wm_on_surface">#DEE3E5</color>
+    <color name="wm_surface_variant">#3F484A</color>
+    <color name="wm_on_surface_variant">#BFC8CA</color>
+    <color name="wm_outline">#899294</color>
+    <color name="wm_outline_variant">#3F484A</color>
+    <color name="wm_inverse_surface">#DEE3E5</color>
+    <color name="wm_inverse_on_surface">#2B3133</color>
+    <color name="wm_surface_dim">#0E1415</color>
+    <color name="wm_surface_bright">#343A3B</color>
+    <color name="wm_surface_container_lowest">#090F10</color>
+    <color name="wm_surface_container_low">#171D1E</color>
+    <color name="wm_surface_container">#1B2122</color>
+    <color name="wm_surface_container_high">#252B2C</color>
+    <color name="wm_surface_container_highest">#303637</color>
+
+    <color name="wm_band_24">#D95926</color>
+    <color name="wm_band_5">#3987E5</color>
+    <color name="wm_band_6">#199E70</color>
+    <color name="wm_band_unknown">#899294</color>
+    <color name="wm_risk">#FFB4AB</color>
+    <color name="wm_good">#7EDBA6</color>
+    <color name="wm_warn">#FFB951</color>
+
+    <color name="wm_radar_disc">#1B2122</color>
+    <color name="wm_radar_ring">#3F484A</color>
+    <color name="wm_radar_label">#899294</color>
+    <color name="wm_radar_sweep">#4FD8EB</color>
+    <color name="wm_radar_signal_off">#3F484A</color>
+
+    <color name="wm_map_overlay">#EB0E1415</color>
+</resources>
